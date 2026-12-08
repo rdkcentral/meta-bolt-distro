@@ -15,6 +15,7 @@ BBLAYERS ?= " \
   ##OEROOT##/meta-openembedded/meta-networking \
   ##OEROOT##/meta-openembedded/meta-multimedia \
   ##OEROOT##/meta-virtualization \
+  ##OEROOT##/meta-rdk-auxiliary \
   ##BOLTROOT##/meta-bolt \
   ##BOLTROOT##/meta-bolt-base \
   ##BOLTROOT##/meta-bolt-tools \
