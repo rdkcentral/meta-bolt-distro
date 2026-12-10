@@ -46,11 +46,13 @@ RDEPENDS:${PN} += "\
      gstreamer1.0-plugins-base \
 "
 # Include the rialto libraries
-RDEPENDS:${PN} += "\
-     rialto-client \
-     rialto-ocdm \
-     rialto-gstreamer \
-"
+#RDEPENDS:${PN} += "\
+#    rialto-client \
+#     rialto-ocdm \
+#     rialto-gstreamer \
+#"
+RDEPENDS:${PN} += "protobuf"
+
 # Include the firebolt client libraries
 RDEPENDS:${PN} += "\
      firebolt-cpp-client \
