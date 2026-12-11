@@ -9,10 +9,10 @@ SUMMARY = "Rialto Client Library"
 LICENSE  = "Apache-2.0"
 LIC_FILES_CHKSUM = "file://LICENSE;md5=327e572d11c37963726ba0b02d30cf2c"
 
-SRC_URI = "git://github.com/rdkcentral/rialto;protocol=https;branch=master"
+SRC_URI = "git://github.com/rdkcentral/rialto;protocol=https;nobranch=1"
 
-# SRCREV for v0.25.0
-SRCREV = "7d7642c47658ee3cd20396e0026bc34c8e3c50c7"
+# SRCREV for v0.22.4-r7
+SRCREV = "5d05f2a89366a3a982d12fa5e6afbfaef48b3aea"
 
 SRC_URI:append = " file://0001-disable-wrappers-for-client-build.patch \
                  "
