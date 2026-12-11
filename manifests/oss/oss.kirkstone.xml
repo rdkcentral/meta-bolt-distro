@@ -22,7 +22,7 @@
   RDK7.0 uses this tag https://github.com/rdkcentral/poky/tree/rdk-4.2.0 which is significantly older version of 15/11/2024 with changes on top --> 
   <project remote="github"
              name="yoctoproject/poky"
-         revision="39df9602b1c0339519be81d1cba9a4a25379309a"
+         revision="rdk/kirkstone"
          upstream="kirkstone"
              path="."/>
 
