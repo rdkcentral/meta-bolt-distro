@@ -5,6 +5,7 @@ LICENSE = "Apache-2.0"
 LIC_FILES_CHKSUM = "file://${LICENSE_LOCATION};md5=7df5a8706277b586ca000838046993d1"
 
 SRC_URI:append = " file://001-enable-building-wayland-code-without-xkb.patch \
+                   file://0002-Prefer-wayland-platform-extension-display-type.patch;patchdir=.. \
                  "
 
 SRC_URI = "${ESSOS_URI}"

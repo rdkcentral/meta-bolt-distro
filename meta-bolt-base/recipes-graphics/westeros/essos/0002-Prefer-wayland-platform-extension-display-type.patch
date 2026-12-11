@@ -1,0 +1,27 @@
+From 690778515f3645a686c9a930e709ff2ee57007cc Mon Sep 17 00:00:00 2001
+From: Eugene Mutavchi <Ievgen_Mutavchi@comcast.com>
+Date: Mon, 14 Dec 2026 15:04:06 +0000
+Subject: [PATCH] Prefer wayland platform extension display type
+
+---
+ essos/essos.cpp | 2 --
+ 1 file changed, 2 deletions(-)
+
+diff --git a/essos/essos.cpp b/essos/essos.cpp
+index cb166137..2dc50add 100644
+--- a/essos/essos.cpp
++++ b/essos/essos.cpp
+@@ -853,10 +853,8 @@ EssAppPlatformDisplayType EssContextGetAppPlatformDisplayType( EssCtx *ctx )
+    {
+       displayType= EssAppPlatformDisplayType_wayland;
+       #ifdef EGL_PLATFORM_WAYLAND_EXT
+-       #ifdef USE_ESS_BRCM_UPSTREAM_WAYLAND
+          displayType= EssAppPlatformDisplayType_waylandExtension;
+          INFO("prefering platform extensions");
+-       #endif //USE_ESS_BRCM_UPSTREAM_WAYLAND
+       #endif //EGL_PLATFORM_WAYLAND_EXT
+    }
+    return displayType;
+-- 
+2.34.1
+
