@@ -16,6 +16,9 @@ inherit autotools pkgconfig
 EXTRA_OECONF:append = " --enable-essoswesterosfree "
 EXTRA_OECONF:append = " --enable-essosresmgrfree "
 
+# prefer wayland platform extension display type
+CXXFLAGS:append = " -DUSE_ESS_BRCM_UPSTREAM_WAYLAND"
+
 PACKAGES =+ "${PN}-examples"
 FILES:${PN}-examples += "${bindir}/*"
 
