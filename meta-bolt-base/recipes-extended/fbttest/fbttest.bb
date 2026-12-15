@@ -6,7 +6,7 @@ LICENSE = "CLOSED"
 inherit cmake pkgconfig
 
 SRC_URI = "git://github.com/rdkcentral/feature-test-tools;protocol=https;nobranch=1"
-SRCREV = "ecf31c20e78d83ccefead28c0fe8a9f1c40a7b37"
+SRCREV = "bae4b894a9c8ea9e418b1219c6f8ac9c37151138"
 SRC_URI[sha256sum] = "781a1c535ac54533365d56b41200e2abf8b93417cb1d4fba82cfd32e1e0ee8b3"
 PV = "3.0.1"
 PR = "r0"
