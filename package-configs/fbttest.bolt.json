@@ -1,0 +1,6 @@
+{
+  "config": "com.rdkcentral.fbttest.json",
+  "bitbake": {
+    "image": "fbttest-bolt-image"
+  }
+}
