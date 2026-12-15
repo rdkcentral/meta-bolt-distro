@@ -7,7 +7,7 @@ LIC_FILES_CHKSUM = "file://${LICENSE_LOCATION};md5=8fb65319802b0c15fc9e0835350ff
 
 #For Westeros recipe
 WESTEROS_URI ?= "git://github.com/rdkcentral/westeros;protocol=https;nobranch=1;name=westeros"
-SRCREV_westeros = "2.1.4"
+SRCREV_westeros = "2.1.5"
 
 #For essos
 ESSOS_URI ?= "git://github.com/rdkcentral/essos;protocol=https;nobranch=1;name=essos"
