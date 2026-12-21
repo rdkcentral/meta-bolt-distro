@@ -11,7 +11,7 @@ RDEPENDS:${PN} += "zip"
 RDEPENDS:${PN} += "tar"
 
 SRC_URI = "git://github.com/rdkcentral/bolt-tools.git;branch=main;protocol=https"
-SRCREV = "6270d2338f97e6475ecfaecccb1c64e6dddd190e"
+SRCREV = "f71ae682e3d2b9c59fc354f19177bb96715a60ea"
 
 S = "${WORKDIR}/git/bolt"
 

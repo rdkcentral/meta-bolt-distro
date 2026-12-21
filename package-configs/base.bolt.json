@@ -2,5 +2,8 @@
   "config": "com.rdkcentral.base.json",
   "bitbake": {
     "image": "base-bolt-image"
+  },
+  "compatibility": {
+    "guarantees": "base.guarantees.json"
   }
 }
