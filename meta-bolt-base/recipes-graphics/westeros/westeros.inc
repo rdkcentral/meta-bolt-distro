@@ -10,5 +10,7 @@ WESTEROS_URI ?= "git://github.com/rdkcentral/westeros;protocol=https;nobranch=1;
 SRCREV_westeros = "2.1.4"
 
 #For essos
-ESSOS_URI ?= "git://github.com/rdkcentral/essos;protocol=https;nobranch=1;name=essos"
-SRCREV_essos = "2.1.2"
+#ESSOS_URI ?= "git://github.com/rdkcentral/essos;protocol=https;nobranch=1;name=essos"
+#SRCREV_essos = "2.1.2"
+ESSOS_URI = "git://github.com/rdkcentral/essos;protocol=https;branch=feature/make_xkbcommon_support_optional;name=essos"
+SRCREV_essos = "${AUTOREV}"
